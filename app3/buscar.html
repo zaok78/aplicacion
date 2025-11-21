@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Buscar - Biblioteca Perú</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="logo">Biblioteca Perú</div>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="buscar.html">Buscar</a>
+      <a href="acerca.html">Acerca</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>Buscador de autores</h2>
+
+    <div class="controls">
+      <input id="searchInput" class="input" type="text" placeholder="Escribe el nombre del autor...">
+      <select id="filtroEtapa" class="select">
+        <option value="todas">Todas las etapas</option>
+        <option value="Siglo XIX">Siglo XIX</option>
+        <option value="Siglo XX">Siglo XX</option>
+        <option value="Contemporánea">Contemporánea</option>
+      </select>
+
+      <select id="filtroCorriente" class="select">
+        <option value="todas">Todas las corrientes</option>
+      </select>
+    </div>
+
+    <p id="citaInicial" class="cita">"La literatura peruana es un mapa infinito de voces que siguen hablando a través del tiempo."</p>
+
+    <section id="resultados" class="autores-grid"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
